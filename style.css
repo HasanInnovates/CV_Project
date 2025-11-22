@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #e1e0e0;
+    font-family: "Roboto", sans-serif;
+}
+
+.container{
+    max-width: 700px;
+    background-color: #bce9e9;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header{
+
+}
+
+.profile-img{
+
+    width: 100px;
+    height: 100px;
+    border: 3px solid white;
+    border-radius: 50%;
+    float: left;
+}
+.header-bio{
+    float: left;
+    padding: 25px;
+    
+}
+h1, h2, h3, h4, h5, h6{
+    color: #ffffff;
+}
+
+.header-contact{
+    float: right;
+    padding: 25px;
+    font-weight: bold;
+}
+.header-contact p a{
+    text-decoration: none;
+    color: white
+}
+
+.header-contact p a:hover{
+    text-decoration: underline;
+    color: tomato
+    }
+.div-clear{
+    clear: both;
+}
+
+hr{
+    border: 3px solid black;
+    width: 100%;
+    margin:20px auto;
+    border-bottom: none;
+}
+
+.work-section{
+
+}
+.left-div{
+    float: left;
+    width: 25%;
+}
+.right-div{
+    float: right;
+    width: 75%;
+    text-align: justify;
+    margin-bottom: 10px;
+}
+.info-title{
+    color: teal;
+
+}
+
+.common-clear{
+    clear: both;
+}
+.section-hr{
+    border: 1px solid black;
+    border-bottom: none;
+    margin: 20px auto;
+}
+
+.diploma{
+    float: left;
+    width: auto
+}
+
+.ssc{
+    float: right;
+    width:auto;   
+}
+
+.footer-section{
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+}
+
+.footer-section a{
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+}
+.footer-section a:hover{
+    text-decoration: underline;
+    color: tomato;
+}
+
+.footer-section p{
+    color: white;
+    margin-top: 10px;
+}
